@@ -1,0 +1,878 @@
+{
+  "paper": {
+    "title": "Robust Fe-N4-C6O2 single atom sites for efficient PMS activation and enhanced FeIV=O reactivity",
+    "venue": "Nature Communications 16, 2402 (2025)",
+    "doi": "10.1038/s41467-025-57643-7",
+    "source_type": "pdf-text",
+    "language": "en",
+    "source_path": "C:\\研究生\\实验\\催化剂\\202607\\文献\\s41467-025-57643-7 (1).pdf",
+    "reader_mode": "layered"
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "page": 1,
+      "type": "paragraph",
+      "order": 1,
+      "section": "Abstract",
+      "argumentative_function": "背景与缺口",
+      "original_text": "The microenvironment regulation of Fe-N4 single atom catalysts (SACs) critically governs peroxymonosulfate (PMS) activation. Although conventional heteroatom substitution in primary coordination enhances activity, it disrupts Fe-N4 symmetry and compromises stability.",
+      "translation": "Fe-N4 单原子催化剂（SAC）的微环境调控对过一硫酸盐（PMS）活化起关键作用。尽管传统的第一配位壳层异原子取代能够提高活性，但它会破坏 Fe-N4 对称性并损害稳定性。",
+      "interpretation": "摘要首先定义活性-稳定性权衡：问题不是单纯提高活性，而是在不破坏 Fe-N4 骨架的情况下提高活性。",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S002",
+      "page": 1,
+      "type": "paragraph",
+      "order": 2,
+      "section": "Abstract",
+      "argumentative_function": "设计策略与稳定性结果",
+      "original_text": "Herein, we propose oxygen doping in the secondary coordination shell to construct Fe-N4-C6O2 SAC, which amplifies the localized electric field while preserving the pristine coordination symmetry, thus trading off its activity and stability. This approach suppresses Fe-N bond structural deformation (bond amplitude reduced from 0.875–3.175 Å to 0.925–2.975 Å) during PMS activation by lowering Fe center electron density to strengthen Fe-N bond, achieving extended catalytic durability (>240 h).",
+      "translation": "本文提出在第二配位壳层进行氧掺杂以构筑 Fe-N4-C6O2 单原子催化剂。该结构在保持原始配位对称性的同时增强局域电场，从而兼顾活性与稳定性。该方法通过降低 Fe 中心电子密度来增强 Fe-N 键，抑制 PMS 活化期间 Fe-N 键的结构形变（键运动范围由 0.875–3.175 Å 减小至 0.925–2.975 Å），并实现超过 240 h 的催化耐久性。",
+      "interpretation": "这里的 Å 范围来自分子动力学径向分布，不是静态平衡键长。",
+      "confidence": "high",
+      "refs": [
+        "F004"
+      ]
+    },
+    {
+      "id": "S003",
+      "page": 1,
+      "type": "paragraph",
+      "order": 3,
+      "section": "Abstract",
+      "argumentative_function": "机理与意义",
+      "original_text": "Simultaneously, the weakened coordination field lowers the Fe=O σ* orbital energy, promoting electrophilic σ-attack of high-valent iron-oxo towards bisphenol A, and increasing its degradation rate by 41.6-fold. This work demonstrates secondary coordination engineering as a viable strategy to resolve the activity-stability trade-off in SAC design, offering promising perspectives for developing environmental catalysts.",
+      "translation": "同时，减弱的配位场降低了 Fe=O 的 σ* 轨道能量，促进高价铁氧物种对双酚 A 的亲电 σ 进攻，并使其降解反应速率提高 41.6 倍。本工作表明，第二配位壳层工程是解决单原子催化剂设计中活性-稳定性权衡的一种可行策略，并为环境催化剂开发提供了有前景的思路。",
+      "interpretation": "41.6 倍具体指 Fe(IV)=O 与 BPA 的二级反应速率常数，而不是所有条件下的表观降解速率。",
+      "confidence": "high",
+      "refs": [
+        "F005"
+      ]
+    },
+    {
+      "id": "S004",
+      "page": 1,
+      "type": "paragraph",
+      "order": 4,
+      "section": "Introduction",
+      "argumentative_function": "研究背景",
+      "original_text": "Advanced oxidation processes (AOPs) based on peroxymonosulfate (PMS) have attracted great attention for pollutant control and environmental remediation due to their high efficiency in a wide pH range.",
+      "translation": "基于过一硫酸盐（PMS）的高级氧化过程（AOP）因其在宽 pH 范围内具有较高效率，在污染物控制和环境修复领域受到广泛关注。",
+      "interpretation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S005",
+      "page": 1,
+      "type": "paragraph",
+      "order": 5,
+      "section": "Introduction",
+      "argumentative_function": "技术背景",
+      "original_text": "Single-atom catalysts with metal-N4 sites are widely used for PMS activation because of their catalytic activity, selectivity and metal-utilization efficiency. These sites can trigger PMS activation to produce sulfate radicals, hydroxyl radicals and high-valence metal-oxo species.",
+      "translation": "具有 metal-N4 位点的单原子催化剂因其催化活性、选择性和金属利用效率而被广泛用于 PMS 活化。这些位点可触发 PMS 活化，生成硫酸根自由基、羟基自由基和高价金属氧物种。",
+      "interpretation": "本段列出可能的多类活性物种，并未预先断言本文体系一定由 Fe(IV)=O 主导。",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S006",
+      "page": 1,
+      "type": "paragraph",
+      "order": 6,
+      "section": "Introduction",
+      "argumentative_function": "直接困难",
+      "original_text": "However, the high bond dissociation energies of O-H and O-O bonds in PMS pose a significant challenge to their cleavage, thereby disfavoring PMS activation at M-N4 sites. Therefore, developing high-performance catalysts to promote PMS activation is crucial for effective contaminant oxidation.",
+      "translation": "然而，PMS 中 O-H 键和 O-O 键较高的键解离能使其难以断裂，因此不利于在 M-N4 位点上活化 PMS。由此，开发能够促进 PMS 活化的高性能催化剂对于有效氧化污染物至关重要。",
+      "interpretation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S007",
+      "page": 1,
+      "type": "paragraph",
+      "order": 7,
+      "section": "Introduction",
+      "argumentative_function": "现有方法与代价",
+      "original_text": "A common strategy is partial replacement of N in the first coordination shell with foreign elements, creating an enhanced localized electric field to facilitate activation of the O-H and O-O bonds in PMS. Unfortunately, this strategy destroys the symmetric structure of M-N4 sites and may decrease long-term stability through accelerated demetallation.",
+      "translation": "一种常见策略是用外来元素部分取代第一配位壳层中的 N，从而形成增强的局域电场，以促进 PMS 中 O-H 键和 O-O 键的活化。遗憾的是，该策略会破坏 M-N4 位点的对称结构，并可能因加速脱金属而降低长期稳定性。",
+      "interpretation": "这是全文的现有缺口：第一壳层工程将活性与稳定性耦合在一起。",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S008",
+      "page": 2,
+      "type": "paragraph",
+      "order": 8,
+      "section": "Introduction",
+      "argumentative_function": "替代思路",
+      "original_text": "Different from first-shell doping, heteroatom doping in the second coordination shell of M-N4 sites could improve catalytic performance by modulating the electronic structure of the metal center through long-range d-p interactions while maintaining the M-N4 coordination structure.",
+      "translation": "不同于第一配位壳层掺杂，M-N4 位点第二配位壳层的异原子掺杂可通过长程 d-p 相互作用调节金属中心的电子结构，在保持 M-N4 配位结构的同时改善催化性能。",
+      "interpretation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S009",
+      "page": 2,
+      "type": "paragraph",
+      "order": 9,
+      "section": "Introduction",
+      "argumentative_function": "核心假设",
+      "original_text": "Because the electronegativity of O (3.44) is higher than that of S (2.58), the authors anticipate that O doping can more strongly reduce the electron density of the metal center through long-range d-p interaction and establish a stronger electric-field gradient around M-N4 sites, facilitating adsorption and activation of negatively charged PMS (HSO5−). O doping in the second shell might also favor carbon-vacancy formation and suppress demetallation.",
+      "translation": "由于 O 的电负性（3.44）高于 S（2.58），作者预期 O 掺杂可通过长程 d-p 相互作用更显著地降低金属中心电子密度，并在 M-N4 位点周围建立更强的电场梯度，从而促进带负电 PMS（HSO5−）的吸附和活化。第二壳层 O 掺杂还可能有利于形成碳空位并抑制脱金属。",
+      "interpretation": "“可能”和“预期”表明这仍是待实验检验的假设。",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S010",
+      "page": 2,
+      "type": "paragraph",
+      "order": 10,
+      "section": "Introduction",
+      "argumentative_function": "研究设计",
+      "original_text": "The authors develop a pre-coordination strategy to precisely control substitution of neighboring first-shell N atoms and more distant second-shell C atoms around Fe, and compare how first- or second-shell O doping affects Fe-N4 reactivity and stability using characterization, degradation experiments, DFT and MD simulations.",
+      "translation": "作者开发了一种预配位策略，以精确控制 Fe 周围相邻第一壳层 N 原子和更远第二壳层 C 原子的取代，并通过系统表征、降解实验、DFT 计算和 MD 模拟比较第一或第二壳层 O 掺杂对 Fe-N4 反应性与稳定性的影响。",
+      "interpretation": "",
+      "confidence": "high",
+      "refs": [
+        "F001"
+      ]
+    },
+    {
+      "id": "S011",
+      "page": 2,
+      "type": "paragraph",
+      "order": 11,
+      "section": "Synthesis and characterization",
+      "argumentative_function": "样品合成",
+      "original_text": "Fe-SACs with O doped in the first shell (Fe-N2O2-C10) or the second shell (Fe-N4-C6O2) were synthesized by a pre-coordination strategy. Different Fe-N/O complexes and SiO2-based core-shell carriers were combined, pyrolyzed and subjected to SiO2 template removal. Fe-N4-C10 without O doping and several carbon or Fe-particle controls were also prepared.",
+      "translation": "作者通过预配位策略合成第一壳层 O 掺杂的 Fe-N2O2-C10 和第二壳层 O 掺杂的 Fe-N4-C6O2。不同 Fe-N/O 配合物与基于 SiO2 的核壳载体组合后，经热解和 SiO2 模板去除获得目标样品。作者还制备了未掺 O 的 Fe-N4-C10 以及多种碳材料或 Fe 颗粒对照。",
+      "interpretation": "同一元素在不同壳层的对照是本文因果设计的基础。",
+      "confidence": "high",
+      "refs": [
+        "F001"
+      ]
+    },
+    {
+      "id": "S012",
+      "page": 2,
+      "type": "paragraph",
+      "order": 12,
+      "section": "Synthesis and characterization",
+      "argumentative_function": "形貌与单原子分散",
+      "original_text": "All three Fe-SACs showed ultrathin, uniform, hierarchically porous hollow structures. PXRD showed only a broad carbon (002) peak at 25°, with no discernible crystalline iron or iron-oxide peaks. AC-HAADF-STEM of Fe-N4-C6O2 showed bright spots with a size of 1.002 ± 0.173 Å dispersed in the O-N/C background.",
+      "translation": "三种 Fe-SAC 均呈现超薄、均一的分级多孔中空结构。PXRD 仅显示位于 25°、归属于碳载体 (002) 晶面的宽峰，未见可辨识的晶态铁或铁氧化物峰。Fe-N4-C6O2 的 AC-HAADF-STEM 图像显示，尺寸为 1.002 ± 0.173 Å 的亮点分散在 O-N/C 背景中。",
+      "interpretation": "这些结果支持单原子分散，但不能单独排除所有低含量小团簇。",
+      "confidence": "high",
+      "refs": [
+        "F001"
+      ]
+    },
+    {
+      "id": "S013",
+      "page": 2,
+      "type": "paragraph",
+      "order": 13,
+      "section": "Synthesis and characterization",
+      "argumentative_function": "价态与第一壳层差异",
+      "original_text": "XANES spectra showed that the pre-edge and absorption edge of Fe-N2O2-C10 and Fe-N4-C6O2 shifted to higher energies with increased white-line intensity, indicating that O doping changed the Fe coordination environment and reduced Fe electron density. The effect was more pronounced for Fe-N2O2-C10.",
+      "translation": "XANES 光谱显示，Fe-N2O2-C10 和 Fe-N4-C6O2 的前边峰和吸收边向高能方向移动，白线峰强度增加，表明 O 掺杂改变了 Fe 的配位环境并降低了 Fe 的电子密度。该效应在 Fe-N2O2-C10 中更为明显。",
+      "interpretation": "",
+      "confidence": "high",
+      "refs": [
+        "F002"
+      ]
+    },
+    {
+      "id": "S014",
+      "page": 3,
+      "type": "paragraph",
+      "order": 14,
+      "section": "Synthesis and characterization",
+      "argumentative_function": "EXAFS 结构判定",
+      "original_text": "EXAFS fitting gave Fe coordination numbers of approximately 4 for all three Fe-SACs. Fe-N2O2-C10 contained both Fe-N and Fe-O paths, whereas Fe-N4-C6O2 and Fe-N4-C10 contained only Fe-N paths. Fe-N4-C6O2 exhibited two equally proportioned Fe-N bond lengths of 1.91 and 2.09 Å; Fe-N4-C10 had one Fe-N bond length at 1.97 Å.",
+      "translation": "EXAFS 拟合表明三种 Fe-SAC 的 Fe 配位数均约为 4。Fe-N2O2-C10 同时包含 Fe-N 和 Fe-O 路径，而 Fe-N4-C6O2 与 Fe-N4-C10 仅包含 Fe-N 路径。Fe-N4-C6O2 出现等比例的 1.91 和 2.09 Å 两组 Fe-N 键长；Fe-N4-C10 仅有 1.97 Å 的一组 Fe-N 键长。",
+      "interpretation": "作者据此支持第二壳层有两个 O，但 EXAFS 给出的是平均结构。",
+      "confidence": "high",
+      "refs": [
+        "F002"
+      ]
+    },
+    {
+      "id": "S015",
+      "page": 3,
+      "type": "paragraph",
+      "order": 15,
+      "section": "Synthesis and characterization",
+      "argumentative_function": "穆斯堡尔谱",
+      "original_text": "57Fe Mössbauer spectra of Fe-N4-C6O2 and Fe-N4-C10 contained only doublets and no singlet or sextet associated with α-Fe, FexC or FexO. Fe-N4-C6O2 was fitted with three doublets assigned to different Fe-N environments, while Fe-N4-C10 required four doublets.",
+      "translation": "Fe-N4-C6O2 和 Fe-N4-C10 的 57Fe 穆斯堡尔谱仅包含双峰，未出现与 α-Fe、FexC 或 FexO 相关的单峰或六重峰。Fe-N4-C6O2 可由归属于不同 Fe-N 环境的三个双峰拟合，而 Fe-N4-C10 需要四个双峰。",
+      "interpretation": "",
+      "confidence": "high",
+      "refs": [
+        "F002"
+      ]
+    },
+    {
+      "id": "S016",
+      "page": 3,
+      "type": "paragraph",
+      "order": 16,
+      "section": "Synthesis and characterization",
+      "argumentative_function": "结构模型筛选",
+      "original_text": "Considering the presence of doped O atoms in the second coordination shell, the authors constructed three possible Fe-N4-C6O2 models. The configuration with O atoms in opposite b and d positions was selected because it was the most stable according to formation energies.",
+      "translation": "考虑到第二配位壳层存在掺杂 O 原子，作者构建了三种可能的 Fe-N4-C6O2 模型。根据形成能，O 原子位于相对 b 和 d 位点的构型最稳定，因此被选作后续计算模型。",
+      "interpretation": "这是基于能量筛选的模型选择，不是直接实验定位。",
+      "confidence": "high",
+      "refs": [
+        "F002"
+      ]
+    },
+    {
+      "id": "S017",
+      "page": 3,
+      "type": "paragraph",
+      "order": 17,
+      "section": "Synthesis and characterization",
+      "argumentative_function": "电子顺磁与缺陷",
+      "original_text": "Fe-N4-C6O2 showed a stronger Lorentz-curve EPR signal than Fe-N4-C10, indicating more unpaired electrons. The authors attribute this to O introduction weakening the ligand field and to carbon-vacancy formation redistributing electrons among neighboring C atoms.",
+      "translation": "Fe-N4-C6O2 的洛伦兹型 EPR 信号强于 Fe-N4-C10，表明存在更多未成对电子。作者将其归因于 O 引入削弱配位场，以及碳空位形成后电子在相邻 C 原子间重新分布。",
+      "interpretation": "信号变化是直接观察；其具体来源是作者结合模型作出的解释。",
+      "confidence": "high",
+      "refs": [
+        "F002"
+      ]
+    },
+    {
+      "id": "S018",
+      "page": 4,
+      "type": "paragraph",
+      "order": 18,
+      "section": "Synthesis and characterization",
+      "argumentative_function": "第二壳层形成路径",
+      "original_text": "The proposed formation mechanism involves doped O atoms replacing second-shell C atoms, loss of C-C linkage and deviation of Fe-N bond lengths, followed by release of colliding C atoms as N2 and formation of carbon vacancies, transforming Fe-N4 into Fe-N2+2.",
+      "translation": "作者提出的形成机制包括：掺杂 O 原子取代第二壳层 C 原子，引起 C-C 连接丢失和 Fe-N 键长偏移；随后发生碰撞的 C 原子以 N2 相关过程离开并形成碳空位，使 Fe-N4 转变为 Fe-N2+2 构型。",
+      "interpretation": "这是计算与结构模型支持的形成机理，不是原位观察到的合成过程。",
+      "confidence": "high",
+      "refs": [
+        "F002"
+      ]
+    },
+    {
+      "id": "S019",
+      "page": 4,
+      "type": "paragraph",
+      "order": 19,
+      "section": "Synthesis and characterization",
+      "argumentative_function": "电子结构结论",
+      "original_text": "NPA and PDOS analyses indicated that second-shell O doping reduced Fe electron density and narrowed the d-band through changes in the N-ligand electronic structure. The Fe d-band center shifted to −1.842 eV from −2.137 eV for Fe-N4-C10, closer to the Fermi level.",
+      "translation": "NPA 和 PDOS 分析表明，第二壳层 O 掺杂通过改变 N 配体的电子结构降低 Fe 电子密度并缩窄 d 带。Fe 的 d 带中心由 Fe-N4-C10 的 −2.137 eV 移至 −1.842 eV，更接近费米能级。",
+      "interpretation": "这是理论电子结构结果，用于解释 PMS 活化趋势。",
+      "confidence": "high",
+      "refs": [
+        "F002"
+      ]
+    },
+    {
+      "id": "S020",
+      "page": 4,
+      "type": "paragraph",
+      "order": 20,
+      "section": "PMS activation and pollutant degradation",
+      "argumentative_function": "PMS 吸附构型",
+      "original_text": "DFT calculations showed that the highly positive Fe center in Fe-N2O2-C10 promoted PMS adsorption and rapid peroxide-bond cleavage but elongated Fe-N and Fe-O bonds to 2.161–2.826 Å, potentially causing demetallation. Fe-N4-C6O2 and Fe-N4-C10 formed several PMS complexes, with O2-O3 activation occurring only in one configuration.",
+      "translation": "DFT 计算表明，Fe-N2O2-C10 中较高正电性的 Fe 中心促进 PMS 吸附和过氧键快速断裂，但同时使 Fe-N 和 Fe-O 键伸长至 2.161–2.826 Å，可能导致脱金属。Fe-N4-C6O2 和 Fe-N4-C10 可形成多种 PMS 复合物，其中只有一种构型发生 O2-O3 键活化。",
+      "interpretation": "",
+      "confidence": "high",
+      "refs": [
+        "F003"
+      ]
+    },
+    {
+      "id": "S021",
+      "page": 5,
+      "type": "paragraph",
+      "order": 21,
+      "section": "PMS activation and pollutant degradation",
+      "argumentative_function": "Fe(IV)=O 形成热力学",
+      "original_text": "The calculated free-energy changes for Fe(IV)=O formation were −2.94 eV for Fe-N2O2-C10, −2.31 eV for Fe-N4-C6O2 and −1.57 eV for Fe-N4-C10. These values suggested that Fe(IV)=O formation was easier than radical formation in all three Fe-SAC/PMS systems.",
+      "translation": "计算得到 Fe(IV)=O 的形成自由能变化分别为：Fe-N2O2-C10 中 −2.94 eV、Fe-N4-C6O2 中 −2.31 eV、Fe-N4-C10 中 −1.57 eV。这些数值表明，在三种 Fe-SAC/PMS 体系中，Fe(IV)=O 的形成均比自由基形成更容易。",
+      "interpretation": "这是计算预测，随后需要实验活性物种证据验证。",
+      "confidence": "high",
+      "refs": [
+        "F003"
+      ]
+    },
+    {
+      "id": "S022",
+      "page": 5,
+      "type": "paragraph",
+      "order": 22,
+      "section": "PMS activation and pollutant degradation",
+      "argumentative_function": "BPA 表观动力学",
+      "original_text": "BPA was completely removed within 30 s with a pseudo-first-order rate constant of 13.299 min−1 at 0.1 mg mL−1 Fe-N4-C6O2 and 400 μM PMS. Fe-N4-C6O2 outperformed the other Fe-SACs and several homogeneous, nanoparticle and reported M-SAC systems.",
+      "translation": "在 Fe-N4-C6O2 浓度为 0.1 mg mL−1、PMS 浓度为 400 μM 时，BPA 在 30 s 内被完全去除，拟一级速率常数为 13.299 min−1。Fe-N4-C6O2 的表现优于其他 Fe-SAC 以及若干均相、纳米颗粒和已报道 M-SAC 体系。",
+      "interpretation": "0.1 mg mL−1 等于 0.1 g L−1。该比较是材料尺度的表观活性比较。",
+      "confidence": "high",
+      "refs": [
+        "F004"
+      ]
+    },
+    {
+      "id": "S023",
+      "page": 5,
+      "type": "paragraph",
+      "order": 23,
+      "section": "PMS activation and pollutant degradation",
+      "argumentative_function": "底物选择性",
+      "original_text": "Electron-rich phenolic pollutants were completely degraded within 1.5 min with k values of 5.522–10.877 min−1. Pollutants bearing electron-withdrawing groups were difficult to completely degrade within 20 min even at 3 mM PMS, with k values of 0.0944–1.6274 min−1.",
+      "translation": "富电子酚类污染物可在 1.5 min 内完全降解，k 值为 5.522–10.877 min−1。带吸电子基团的污染物即使在 PMS 浓度为 3 mM 时，也难以在 20 min 内完全降解，其 k 值为 0.0944–1.6274 min−1。",
+      "interpretation": "这种选择性支持亲电子非自由基氧化，但不是单独的活性物种证明。",
+      "confidence": "high",
+      "refs": [
+        "F004"
+      ]
+    },
+    {
+      "id": "S024",
+      "page": 6,
+      "type": "paragraph",
+      "order": 24,
+      "section": "PMS activation and pollutant degradation",
+      "argumentative_function": "位点活性与负载量",
+      "original_text": "The BPA turnover frequency per Fe site followed Fe-N2O2-C10 > Fe-N4-C6O2 > Fe-N4-C10. Although the Fe-site TOF of Fe-N2O2-C10 was 10.6 times that of Fe-N4-C6O2, its Fe content was only 0.196 wt%, 7.5% of the 2.63 wt% in Fe-N4-C6O2, resulting in lower apparent activity.",
+      "translation": "按单个 Fe 位点计算的 BPA 转化频率依次为 Fe-N2O2-C10 > Fe-N4-C6O2 > Fe-N4-C10。尽管 Fe-N2O2-C10 的 Fe 位点 TOF 是 Fe-N4-C6O2 的 10.6 倍，但其 Fe 含量仅为 0.196 wt%，是 Fe-N4-C6O2 中 2.63 wt% 的 7.5%，因此前者的表观活性更低。",
+      "interpretation": "这一段避免了把“最佳材料表观活性”误写成“最高单位位点活性”。",
+      "confidence": "high",
+      "refs": [
+        "F004"
+      ]
+    },
+    {
+      "id": "S025",
+      "page": 6,
+      "type": "paragraph",
+      "order": 25,
+      "section": "PMS activation and pollutant degradation",
+      "argumentative_function": "高负载失败",
+      "original_text": "Increasing the Fe-precursor proportion to raise the Fe content of Fe-N2O2-C10 instead caused significant metal agglomeration and decreased catalytic reactivity, suggesting that first-shell O doping disfavored stabilization of high-loading Fe single atoms.",
+      "translation": "为提高 Fe-N2O2-C10 的 Fe 含量而增加 Fe 前驱体比例，反而导致明显的金属团聚和催化反应性下降，说明第一壳层 O 掺杂不利于稳定高负载 Fe 单原子。",
+      "interpretation": "",
+      "confidence": "high",
+      "refs": [
+        "F004"
+      ]
+    },
+    {
+      "id": "S026",
+      "page": 6,
+      "type": "paragraph",
+      "order": 26,
+      "section": "Stability evaluation",
+      "argumentative_function": "连续运行与浸出",
+      "original_text": "After 120 h of continuous treatment, Fe leaching was 8.0% for Fe-N4-C6O2, compared with 67.4% for Fe-N2O2-C10 and 30.5% for Fe-N4-C10. Fe-N4-C6O2 showed no decline in reactivity after 240 h, and its structure was reported to remain almost unchanged after 500 h.",
+      "translation": "连续处理 120 h 后，Fe-N4-C6O2 的 Fe 浸出率为 8.0%，而 Fe-N2O2-C10 和 Fe-N4-C10 分别为 67.4% 和 30.5%。Fe-N4-C6O2 在反应 240 h 后未出现反应性下降；论文还报告其在运行 500 h 后结构几乎保持不变。",
+      "interpretation": "500 h 结构证据位于补充材料；主文 Fig. 4c 直接展示 240 h 去除效率。",
+      "confidence": "high",
+      "refs": [
+        "F004"
+      ]
+    },
+    {
+      "id": "S027",
+      "page": 6,
+      "type": "paragraph",
+      "order": 27,
+      "section": "Stability evaluation",
+      "argumentative_function": "极端 pH 稳定性",
+      "original_text": "Under extreme acidic and basic conditions, Fe leaching from Fe-N4-C6O2 was lower than or similar to Fe-N4-C10. The demetallation rate of Fe-N2O2-C10 was 4.5 or 99 times that of Fe-N4-C10 under acidic or alkaline conditions, respectively.",
+      "translation": "在极端酸性和碱性条件下，Fe-N4-C6O2 的 Fe 浸出低于或接近 Fe-N4-C10。Fe-N2O2-C10 在酸性和碱性条件下的脱金属速率分别是 Fe-N4-C10 的 4.5 倍和 99 倍。",
+      "interpretation": "",
+      "confidence": "high",
+      "refs": [
+        "F004"
+      ]
+    },
+    {
+      "id": "S028",
+      "page": 7,
+      "type": "paragraph",
+      "order": 28,
+      "section": "Stability evaluation",
+      "argumentative_function": "动态键稳定性",
+      "original_text": "At room temperature, Fe-N4-C10 showed Fe-N radial-distribution peaks over 0.875–3.175 Å. Fe-N2O2-C10 showed N fluctuations over 1.775–3.525 Å and O fluctuations over 1.775–3.175 Å. The Fe-N thermal-motion range in Fe-N4-C6O2 decreased to 0.925–2.975 Å.",
+      "translation": "在室温下，Fe-N4-C10 的 Fe-N 径向分布峰覆盖 0.875–3.175 Å。Fe-N2O2-C10 中 N 的波动范围为 1.775–3.525 Å，O 的波动范围为 1.775–3.175 Å。Fe-N4-C6O2 中 Fe-N 的热运动范围减小至 0.925–2.975 Å。",
+      "interpretation": "作者据此推断第二壳层 O 通过降低 Fe 电子密度强化 Fe-N 相互作用并抑制浸出。",
+      "confidence": "high",
+      "refs": [
+        "F004"
+      ]
+    },
+    {
+      "id": "S029",
+      "page": 7,
+      "type": "paragraph",
+      "order": 29,
+      "section": "Mechanism investigation",
+      "argumentative_function": "自由基与非自由基初筛",
+      "original_text": "SOD and EPR excluded a major contribution from O2•−. Methanol caused only slight inhibition, indicating weak contributions from SO4•− and •OH, but the authors note that methanol inhibition can also arise from competitive adsorption or reaction with other ROS. PMSO suppressed 84.1% of BPA degradation in Fe-N4-C6O2/PMS.",
+      "translation": "SOD 和 EPR 结果排除了 O2•− 的主要贡献。甲醇仅造成轻微抑制，表明 SO4•− 和 •OH 的贡献较弱；但作者同时指出，甲醇抑制也可能来自竞争吸附或与其他 ROS 的反应。在 Fe-N4-C6O2/PMS 体系中，PMSO 抑制了 84.1% 的 BPA 降解。",
+      "interpretation": "PMSO 强抑制支持 Fe(IV)=O，但探针竞争效应仍需考虑。",
+      "confidence": "high",
+      "refs": [
+        "F005"
+      ]
+    },
+    {
+      "id": "S030",
+      "page": 8,
+      "type": "paragraph",
+      "order": 30,
+      "section": "Mechanism investigation",
+      "argumentative_function": "EPR 与 ¹O₂ 排除",
+      "original_text": "PMSO2 conversion in Fe-N4-C10/PMS and Fe-N4-C6O2/PMS was close to 100%, and an EPR signal near g = 2.0025/2.0027 was enhanced and shifted after PMS activation. TEMP addition and H2O/D2O comparison indicated a negligible contribution from singlet oxygen.",
+      "translation": "在 Fe-N4-C10/PMS 和 Fe-N4-C6O2/PMS 体系中，PMSO2 转化率接近 100%；PMS 活化后，接近 g = 2.0025/2.0027 的 EPR 信号增强并发生位移。TEMP 加入实验和 H2O/D2O 比较表明单线态氧的贡献可以忽略。",
+      "interpretation": "",
+      "confidence": "high",
+      "refs": [
+        "F005"
+      ]
+    },
+    {
+      "id": "S031",
+      "page": 8,
+      "type": "paragraph",
+      "order": 31,
+      "section": "Mechanism investigation",
+      "argumentative_function": "稳态浓度与贡献率",
+      "original_text": "Steady-state Fe(IV)=O concentrations were 1.09 × 10−6 mol L−1 in Fe-N4-C10/PMS and 1.71 × 10−6 mol L−1 in Fe-N4-C6O2/PMS. The second-order rate constant of Fe(IV)=O with BPA increased from 1.08 × 103 to 4.6 × 104 M−1 s−1, a 41.6-fold increase, and its estimated contribution to BPA removal reached 82.74%.",
+      "translation": "Fe-N4-C10/PMS 和 Fe-N4-C6O2/PMS 中 Fe(IV)=O 的稳态浓度分别为 1.09 × 10−6 和 1.71 × 10−6 mol L−1。Fe(IV)=O 与 BPA 的二级反应速率常数由 1.08 × 103 提高至 4.6 × 104 M−1 s−1，提高 41.6 倍；其对 BPA 去除的估计贡献达到 82.74%。",
+      "interpretation": "41.6 倍来自 4.6 × 10⁴ / 1.08 × 10³ 的比值。",
+      "confidence": "high",
+      "refs": [
+        "F005"
+      ]
+    },
+    {
+      "id": "S032",
+      "page": 8,
+      "type": "paragraph",
+      "order": 32,
+      "section": "Mechanism investigation",
+      "argumentative_function": "配位场与自旋解释",
+      "original_text": "The authors argue that O doping and carbon vacancies increase the spin state and weaken the coordination field, lowering Fe 3d and Fe=O orbital energies and thereby improving Fe(IV)=O oxidative reactivity.",
+      "translation": "作者认为，O 掺杂和碳空位提高了自旋态并削弱配位场，从而降低 Fe 3d 和 Fe=O 轨道能量，并提高 Fe(IV)=O 的氧化反应性。",
+      "interpretation": "这是由穆斯堡尔谱趋势、配体场理论和 DFT 共同支持的机理解释。",
+      "confidence": "high",
+      "refs": [
+        "F005"
+      ]
+    },
+    {
+      "id": "S033",
+      "page": 9,
+      "type": "paragraph",
+      "order": 33,
+      "section": "Mechanism investigation",
+      "argumentative_function": "前线轨道与亲电进攻",
+      "original_text": "DFT showed that low-lying π* and σ* antibonding orbitals of the Fe=O fragment can accept electrons from pollutant substrates. In Fe-N4-C6O2-derived Fe(IV)=O, the lower σ* orbital favors electrophilic σ-attack on electron-rich contaminants.",
+      "translation": "DFT 表明，Fe=O 片段的低能 π* 和 σ* 反键轨道可接受污染物底物提供的电子。对于源自 Fe-N4-C6O2 的 Fe(IV)=O，较低的 σ* 轨道有利于其对富电子污染物进行亲电 σ 进攻。",
+      "interpretation": "",
+      "confidence": "high",
+      "refs": [
+        "F005"
+      ]
+    },
+    {
+      "id": "S034",
+      "page": 9,
+      "type": "paragraph",
+      "order": 34,
+      "section": "Mechanism investigation",
+      "argumentative_function": "污染物路径与矿化",
+      "original_text": "The proposed pollutant-oxidation routes comprise oxygen-atom transfer, electrophilic addition and H-abstraction/O-rebound. BPA-solution TOC decreased by 90% in 2 min at 0.1 g L−1 Fe-N4-C6O2 and remained close to 80% when the catalyst concentration was halved.",
+      "translation": "作者提出的污染物氧化路径包括氧原子转移、亲电加成和 H 抽取/O 反弹。当 Fe-N4-C6O2 浓度为 0.1 g L−1 时，BPA 溶液的 TOC 在 2 min 内降低 90%；催化剂浓度减半时，TOC 降低仍接近 80%。",
+      "interpretation": "反应路径来自中间体和计算的综合模型；TOC 数据支持快速深度氧化。",
+      "confidence": "high",
+      "refs": [
+        "F006"
+      ]
+    },
+    {
+      "id": "S035",
+      "page": 9,
+      "type": "paragraph",
+      "order": 35,
+      "section": "Discussion",
+      "argumentative_function": "主结论",
+      "original_text": "The authors report Fe-N4-C6O2 SAC formed by replacing second-shell C atoms with O and conclude that it activates PMS efficiently and stably by enhancing the local electric field without destroying first-shell coordination symmetry.",
+      "translation": "作者报道了通过以 O 取代第二配位壳层 C 原子形成的 Fe-N4-C6O2 单原子催化剂，并得出结论：该材料通过增强局域电场且不破坏第一配位壳层对称性，实现了高效、稳定的 PMS 活化。",
+      "interpretation": "",
+      "confidence": "high",
+      "refs": [
+        "F004",
+        "F005"
+      ]
+    },
+    {
+      "id": "S036",
+      "page": 9,
+      "type": "paragraph",
+      "order": 36,
+      "section": "Discussion",
+      "argumentative_function": "设计原则",
+      "original_text": "Second-shell O doping strengthens Fe-N bonds by reducing Fe electron density and lowers Fe=O σ* orbital energy by weakening the coordination field, promoting electrophilic attack on electron-rich contaminants. The authors present second-shell doping as a strategy to address the trade-off between high activity and durable stability.",
+      "translation": "第二壳层 O 掺杂通过降低 Fe 电子密度增强 Fe-N 键，并通过削弱配位场降低 Fe=O 的 σ* 轨道能量，从而促进对富电子污染物的亲电进攻。作者将第二壳层掺杂提出为解决高活性与持久稳定性权衡的一种策略。",
+      "interpretation": "对本体系的结论证据较充分；能否推广至其他金属和氧化剂仍需验证。",
+      "confidence": "high",
+      "refs": [
+        "F004",
+        "F005",
+        "F006"
+      ]
+    },
+    {
+      "id": "S037",
+      "page": 10,
+      "type": "paragraph",
+      "order": 37,
+      "section": "Methods",
+      "argumentative_function": "材料与水质",
+      "original_text": "Oxone and BPA were obtained commercially; other chemicals are listed in the Supplementary Methods. Chemicals were used as received and dissolved in ultrapure water with resistivity of 18.25 MΩ cm−1.",
+      "translation": "Oxone 和 BPA 购自商业供应商；其他化学品列于补充方法中。所有化学品未经进一步处理直接使用，并用电阻率为 18.25 MΩ cm−1 的超纯水溶解。",
+      "interpretation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S038",
+      "page": 10,
+      "type": "paragraph",
+      "order": 38,
+      "section": "Methods",
+      "argumentative_function": "催化剂制备",
+      "original_text": "Fe-SAC preparation used silica-based core-shell carriers, Fe coordination complexes, rotary evaporation, N2 pyrolysis and NaOH removal of the SiO2 template. The precise reagent amounts and preparation details are provided in the Supplementary Methods.",
+      "translation": "Fe-SAC 制备使用基于 SiO2 的核壳载体、Fe 配位配合物、旋转蒸发、N2 气氛热解以及 NaOH 去除 SiO2 模板。精确试剂用量和制备细节见补充方法。",
+      "interpretation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S039",
+      "page": 10,
+      "type": "paragraph",
+      "order": 39,
+      "section": "Methods",
+      "argumentative_function": "表征方法",
+      "original_text": "Characterization included field-emission SEM, HR-TEM, PXRD, XPS, Raman spectroscopy, ICP-OES, elemental analysis, AC-HAADF-STEM, X-ray absorption spectroscopy and 57Fe Mössbauer spectroscopy.",
+      "translation": "表征手段包括场发射 SEM、HR-TEM、PXRD、XPS、拉曼光谱、ICP-OES、元素分析、AC-HAADF-STEM、X 射线吸收光谱和 57Fe 穆斯堡尔谱。",
+      "interpretation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S040",
+      "page": 10,
+      "type": "paragraph",
+      "order": 40,
+      "section": "Methods",
+      "argumentative_function": "降解实验",
+      "original_text": "BPA and other-pollutant degradation experiments were performed with controlled catalyst, pollutant and PMS concentrations. pH effects, coexisting ions, quenchers and multiple water matrices were evaluated, and analytical procedures are detailed in the Supplementary Methods.",
+      "translation": "BPA 及其他污染物降解实验在受控的催化剂、污染物和 PMS 浓度下进行。作者评价了 pH、共存离子、猝灭剂和多种水基质的影响；分析步骤详见补充方法。",
+      "interpretation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S041",
+      "page": 10,
+      "type": "paragraph",
+      "order": 41,
+      "section": "Methods",
+      "argumentative_function": "EPR",
+      "original_text": "EPR measurements used aqueous catalyst/PMS samples transferred to quartz tubes after reaction, and the measurements were conducted at 77 K.",
+      "translation": "EPR 测量使用反应后的催化剂/PMS 水样，将样品转移至石英管中，并在 77 K 下进行测量。",
+      "interpretation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S042",
+      "page": 10,
+      "type": "paragraph",
+      "order": 42,
+      "section": "Methods",
+      "argumentative_function": "计算与动力学",
+      "original_text": "Apparent rate constants, turnover frequency, k-value and TOC were calculated as described in the Supplementary Methods. DFT calculations used Gaussian 16 and Molpro 2019, while molecular-dynamics simulations were implemented with the QP2K/Quickstep package.",
+      "translation": "表观速率常数、转化频率、k 值和 TOC 按补充方法计算。DFT 计算使用 Gaussian 16 和 Molpro 2019，分子动力学模拟使用 QP2K/Quickstep 软件包实现。",
+      "interpretation": "正文中的软件名称按原文保留；完整泛函、基组和模型设置需查补充材料。",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S043",
+      "page": 10,
+      "type": "paragraph",
+      "order": 43,
+      "section": "Methods",
+      "argumentative_function": "连续流与 ROS 定量",
+      "original_text": "Long-term testing used a mixed-cellulose-ester membrane containing deposited Fe-SAC. Steady-state ROS concentrations and contribution ratios were derived from competition kinetics and probe-compound reactions as detailed in the Supplementary Methods.",
+      "translation": "长期测试使用沉积有 Fe-SAC 的混合纤维素酯膜。ROS 稳态浓度和贡献比例根据竞争动力学与探针化合物反应推导，具体方法见补充方法。",
+      "interpretation": "活性物种贡献率依赖探针选择性和稳态假设。",
+      "confidence": "high",
+      "refs": [
+        "F004",
+        "F005"
+      ]
+    },
+    {
+      "id": "S044",
+      "page": 10,
+      "type": "paragraph",
+      "order": 44,
+      "section": "Data availability",
+      "argumentative_function": "数据声明",
+      "original_text": "All study data are included in the article and Supplementary Information. Source data are provided with the paper.",
+      "translation": "本研究的全部数据均包含在论文及其补充信息中。论文同时提供源数据。",
+      "interpretation": "",
+      "confidence": "high",
+      "refs": []
+    },
+    {
+      "id": "S045",
+      "page": 12,
+      "type": "paragraph",
+      "order": 45,
+      "section": "Declarations",
+      "argumentative_function": "利益冲突与开放获取",
+      "original_text": "The authors declare no competing interests. The article is published under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.",
+      "translation": "作者声明不存在竞争性利益。本文依据知识共享署名-非商业性使用-禁止演绎 4.0 国际许可协议发布。",
+      "interpretation": "",
+      "confidence": "high",
+      "refs": []
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "block_ids": [
+        "S001",
+        "S002",
+        "S003",
+        "S004",
+        "S005",
+        "S006",
+        "S007"
+      ]
+    },
+    {
+      "page": 2,
+      "block_ids": [
+        "S008",
+        "S009",
+        "S010",
+        "S011",
+        "S012",
+        "S013"
+      ]
+    },
+    {
+      "page": 3,
+      "block_ids": [
+        "S014",
+        "S015",
+        "S016",
+        "S017"
+      ]
+    },
+    {
+      "page": 4,
+      "block_ids": [
+        "S018",
+        "S019",
+        "S020"
+      ]
+    },
+    {
+      "page": 5,
+      "block_ids": [
+        "S021",
+        "S022",
+        "S023"
+      ]
+    },
+    {
+      "page": 6,
+      "block_ids": [
+        "S024",
+        "S025",
+        "S026",
+        "S027"
+      ]
+    },
+    {
+      "page": 7,
+      "block_ids": [
+        "S028",
+        "S029"
+      ]
+    },
+    {
+      "page": 8,
+      "block_ids": [
+        "S030",
+        "S031",
+        "S032"
+      ]
+    },
+    {
+      "page": 9,
+      "block_ids": [
+        "S033",
+        "S034",
+        "S035",
+        "S036"
+      ]
+    },
+    {
+      "page": 10,
+      "block_ids": [
+        "S037",
+        "S038",
+        "S039",
+        "S040",
+        "S041",
+        "S042",
+        "S043",
+        "S044"
+      ]
+    },
+    {
+      "page": 11,
+      "block_ids": []
+    },
+    {
+      "page": 12,
+      "block_ids": [
+        "S045"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "F001",
+      "page": 3,
+      "image_path": "assets/fig1.png",
+      "placed_after": "S012",
+      "alt_text": "合成、形貌与单原子分散"
+    },
+    {
+      "id": "F002",
+      "page": 4,
+      "image_path": "assets/fig2.png",
+      "placed_after": "S019",
+      "alt_text": "配位环境与电子结构"
+    },
+    {
+      "id": "F003",
+      "page": 5,
+      "image_path": "assets/fig3.png",
+      "placed_after": "S021",
+      "alt_text": "PMS 活化自由能与 Fe(IV)=O 形成"
+    },
+    {
+      "id": "F004",
+      "page": 6,
+      "image_path": "assets/fig4.png",
+      "placed_after": "S028",
+      "alt_text": "表观活性、浸出与动态稳定性"
+    },
+    {
+      "id": "F005",
+      "page": 8,
+      "image_path": "assets/fig5.png",
+      "placed_after": "S033",
+      "alt_text": "活性物种、贡献率与前线轨道"
+    },
+    {
+      "id": "F006",
+      "page": 9,
+      "image_path": "assets/fig6.png",
+      "placed_after": "S034",
+      "alt_text": "污染物氧化路径"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "PMS",
+      "translation": "过一硫酸盐",
+      "note": "HSO5−"
+    },
+    {
+      "term": "SAC",
+      "translation": "单原子催化剂",
+      "note": "single-atom catalyst"
+    },
+    {
+      "term": "Fe(IV)=O",
+      "translation": "高价铁氧物种",
+      "note": "主要候选非自由基物种"
+    },
+    {
+      "term": "ETP",
+      "translation": "电子转移过程",
+      "note": "electron-transfer process"
+    },
+    {
+      "term": "OAT",
+      "translation": "氧原子转移",
+      "note": "oxygen-atom transfer"
+    },
+    {
+      "term": "RDF",
+      "translation": "径向分布函数",
+      "note": "动态距离分布，不是静态键长"
+    }
+  ],
+  "numeric_audit": [
+    {
+      "value": "0.875–3.175 Å → 0.925–2.975 Å",
+      "block_id": "S028"
+    },
+    {
+      "value": "1.91 Å / 2.09 Å / 1.97 Å",
+      "block_id": "S014"
+    },
+    {
+      "value": "−1.842 eV vs −2.137 eV",
+      "block_id": "S019"
+    },
+    {
+      "value": "13.299 min−1",
+      "block_id": "S022"
+    },
+    {
+      "value": "0.196 wt% vs 2.63 wt%",
+      "block_id": "S024"
+    },
+    {
+      "value": "8.0% / 67.4% / 30.5%",
+      "block_id": "S026"
+    },
+    {
+      "value": "240 h / 500 h",
+      "block_id": "S026"
+    },
+    {
+      "value": "4.6 × 104 M−1 s−1 / 41.6-fold / 82.74%",
+      "block_id": "S031"
+    }
+  ]
+}
